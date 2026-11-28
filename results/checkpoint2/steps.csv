@@ -1,0 +1,8 @@
+step,batch,batch_size,queue_len,used_slots,allocated_slots,reserved_slots,waste_slots,free_slots,admission_no_space,growth_failures,evicted,step_ns
+0,A B,2,0,12,12,0,0,4,0,0,,3373073
+1,A,1,2,5,8,3,0,8,0,1,B,69184
+2,A,1,2,6,8,2,0,8,1,0,,49704
+3,A,1,2,7,8,1,0,8,1,0,,46433
+4,A,1,2,8,8,0,0,8,1,0,,43073
+5,B C,2,0,12,16,2,2,0,0,0,,109718
+6,B C,2,0,14,16,0,2,0,0,0,,74105
