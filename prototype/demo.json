@@ -1,0 +1,9 @@
+{
+  "model": {"seed": 0, "vocab_size": 32, "num_heads": 2, "head_dim": 8},
+  "pool": {"num_blocks": 4, "block_size": 4, "batch_limit": 2},
+  "requests": [
+    {"request_id": "A", "arrival_step": 0, "prompt": [1, 2, 3, 4], "output_length": 5},
+    {"request_id": "B", "arrival_step": 0, "prompt": [5, 6, 7, 8, 9, 10, 11, 12], "output_length": 3},
+    {"request_id": "C", "arrival_step": 1, "prompt": [13, 14, 15], "output_length": 2}
+  ]
+}
